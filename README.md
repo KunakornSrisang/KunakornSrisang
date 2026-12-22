@@ -9,6 +9,6 @@ I'm a first-year cybersecurity student on a double degree program in Thailand an
 
 ### Currently learning
 
-- Python
+- Python and C
 - Linux
 - Networking
